@@ -61,6 +61,7 @@ img { display: block; max-width: 100%; height: auto; }
 .seq figcaption { max-width: 46em; width: 100%; margin-top: 12px; font-size: 14px; color: #333; text-align: left; }
 .seq figcaption b { font-weight: 700; color: var(--ink); }
 .seq figcaption .y { color: var(--mute); margin-left: 6px; }
+.seq h2.part { justify-self: center; max-width: 46em; width: 100%; margin: 24px 0 0; padding-top: 28px; border-top: 1px solid var(--rule); font-size: 12px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
 .pager { display: flex; justify-content: space-between; gap: 16px; padding: 28px var(--pad) 56px; border-top: 1px solid var(--rule); font-size: 14px; }
 .pager a span { display: block; font-size: 12px; color: var(--mute); text-transform: uppercase; letter-spacing: .1em; }
 
