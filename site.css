@@ -85,6 +85,9 @@ img { display: block; max-width: 100%; height: auto; }
 .sources { list-style: none; padding: 0; margin: 0; font-size: 15px; }
 .sources li { padding: 12px 0; border-top: 1px solid var(--rule); }
 .sources li span { color: var(--mute); display: block; font-size: 13px; }
+.sources li.bk { display: flex; gap: 18px; align-items: flex-start; }
+.sources li.bk > a:first-child { flex: none; }
+.sources li.bk img { width: 92px; max-width: none; height: auto; display: block; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
 @media (max-width: 760px) { .bio { grid-template-columns: 1fr; } }
 
 /* footer */
