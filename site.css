@@ -255,3 +255,14 @@ img { display: block; max-width: 100%; height: auto; }
 .pnotes li.h { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); border: 0; }
 .pnotes .rc { color: var(--mute); display: inline-block; min-width: 76px; }
 @media (max-width: 760px) { .catg { grid-template-columns: 1fr; } }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 56px); }
+.duo > a { color: inherit; text-decoration: none; display: block; }
+.duo .ph { aspect-ratio: 3 / 2; overflow: hidden; background: #eee; margin-bottom: 18px; }
+.duo .ph > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.duo .covers { display: flex; align-items: center; justify-content: center; gap: 5%; padding: 0 6%; background: #efede8; }
+.duo .covers img { width: auto; height: auto; max-width: 28%; max-height: 62%; flex: none; box-shadow: 0 6px 18px rgba(0,0,0,.22); }
+.wrap .duo h2 { text-transform: none; color: var(--ink); font-weight: 700; font-size: clamp(26px, 3vw, 36px); line-height: 1.1; margin: 6px 0 12px; letter-spacing: -.01em; }
+.duo p:not(.kicker) { font-family: var(--serif, Georgia, serif); font-size: 17px; line-height: 1.55; margin: 0 0 16px; }
+.duo .more { font-size: 14px; border-bottom: 1px solid currentColor; }
+.duo > a:hover .more { color: var(--mute); }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; gap: 40px; } }
