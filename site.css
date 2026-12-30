@@ -251,7 +251,14 @@ img { display: block; max-width: 100%; height: auto; }
 .fg h3 { font: 12px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); margin: 0 0 6px; }
 .fg ul { list-style: none; margin: 0; padding: 0; font-size: 15px; line-height: 1.6; }
 .fnote { font-size: 13px; color: var(--mute); margin: 8px 0 0; }
-.args { font: 400 18px/1.7 var(--serif); max-width: 46em; margin: 0; }
+.scal { border-top: 0; padding-top: 0; }
+#scaletta { scroll-margin-top: 100px; }
+.temi { columns: 2; column-gap: 56px; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); padding-top: 18px; }
+.temi li { break-inside: avoid; margin: 0 0 14px; font: 400 16px/1.45 var(--serif); }
+.temi b { font: 600 15px/1.4 var(--sans); }
+.temi i { font: 13px var(--sans); color: var(--mute); margin-left: 4px; }
+.temi span { display: block; }
+@media (max-width: 760px) { .temi { columns: 1; } }
 .pnotes { list-style: none; margin: 10px 0 0; padding: 0; font-size: 13px; line-height: 1.45; max-width: 900px; }
 .pnotes li { padding: 5px 0; border-top: 1px solid var(--rule); }
 .pnotes li.h { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); border: 0; }
