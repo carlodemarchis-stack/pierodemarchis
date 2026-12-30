@@ -257,6 +257,22 @@ img { display: block; max-width: 100%; height: auto; }
 .pnotes li.h { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); border: 0; }
 .pnotes .rc { color: var(--mute); display: inline-block; min-width: 76px; }
 @media (max-width: 760px) { .catg { grid-template-columns: 1fr; } }
+/* Reporter '70: the review and the tour */
+.tour h2:first-child { margin-top: 0; }
+.tour h2 { scroll-margin-top: 100px; }
+.tour .tx { font: 400 17px/1.55 var(--serif); max-width: 46em; margin: 0 0 14px; }
+.tour cite a { color: inherit; }
+.stop { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 18px clamp(20px, 4vw, 56px); padding: 26px 0 30px; border-top: 1px solid var(--rule); }
+.stop h3 { font-size: 20px; margin: 0 0 4px; }
+.stop p { font: 400 16px/1.55 var(--serif); margin: 0 0 10px; }
+.stop .when, .stop .fnote { font: 13px/1.5 var(--sans); color: var(--mute); }
+.stop .fnote a { color: inherit; }
+.stop .pics { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
+.stop figure { margin: 0; width: min-content; }
+.stop figure button { all: unset; cursor: zoom-in; display: block; }
+.stop figure img { display: block; height: 250px; width: auto; max-width: none; }
+.stop figcaption { font-size: 13px; color: #444; margin-top: 8px; }
+@media (max-width: 760px) { .stop { grid-template-columns: 1fr; } .stop figure { width: 100%; } .stop figure img { width: 100%; height: auto; } }
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 56px); }
 .duo > a { color: inherit; text-decoration: none; display: block; }
 .duo .ph { aspect-ratio: 3 / 2; overflow: hidden; background: #eee; margin-bottom: 18px; }
