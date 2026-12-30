@@ -251,7 +251,17 @@ img { display: block; max-width: 100%; height: auto; }
 .fg h3 { font: 12px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); margin: 0 0 6px; }
 .fg ul { list-style: none; margin: 0; padding: 0; font-size: 15px; line-height: 1.6; }
 .fnote { font-size: 13px; color: var(--mute); margin: 8px 0 0; }
-.scal { border-top: 0; padding-top: 0; }
+.cat .tx { font: 400 17px/1.55 var(--serif); max-width: 46em; margin: 0 0 14px; }
+.sheets { margin: 22px 0 34px; }
+.sheets .fnote { display: flex; justify-content: space-between; align-items: center; margin: 0 0 8px; }
+.sheets .fnote button { all: unset; cursor: pointer; font-size: 24px; line-height: 1; padding: 6px 14px; color: var(--ink); }
+.sheets .fnote button:focus-visible { outline: 2px solid var(--ink); }
+.strip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 12px; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+.strip figure { flex: none; margin: 0; width: min-content; min-width: 120px; scroll-snap-align: start; }
+.strip figure button { all: unset; cursor: zoom-in; display: block; }
+.strip figure button:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.strip img { display: block; height: 210px; width: auto; max-width: none; }
+.strip figcaption { font-size: 12px; line-height: 1.35; color: #444; margin-top: 6px; }
 #scaletta { scroll-margin-top: 100px; }
 .temi { columns: 2; column-gap: 56px; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); padding-top: 18px; }
 .temi li { break-inside: avoid; margin: 0 0 14px; font: 400 16px/1.45 var(--serif); }
