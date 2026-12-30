@@ -96,6 +96,7 @@ img { display: block; max-width: 100%; height: auto; }
 .sources li.bk .gph { margin: 10px 0 0; }
 .sources li.bk .gph span { display: inline; }
 .sources li.bk .gph img { width: auto; height: 64px; box-shadow: none; }
+.sources li.bk .gph.page img { height: 150px; border: 1px solid var(--rule); }
 .sources .bt { margin: 8px 0 0; font-size: 14px; line-height: 1.55; color: #333; max-width: 46em; }
 @media (max-width: 760px) { .bio { grid-template-columns: 1fr; grid-template-rows: none; } .bio .text { grid-column: 1; grid-row: auto; } }
 
